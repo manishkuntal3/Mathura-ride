@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>Mathura Vrindavan Cab Booking | Book Your Ride</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--gold:#f4b942;--ink:#142536;--muted:#64748b;--bg:#f4f7fb;--line:#e4eaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 18px #00182c25}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:21px;font-weight:850;letter-spacing:.2px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:24px;font-size:14px;color:#e5edf5}.navcta,.btn{background:var(--gold);color:#182b3d;padding:12px 18px;border-radius:10px;font-weight:800;display:inline-block;border:0;cursor:pointer}
+.hero{background:linear-gradient(115deg,#102a43 0%,#164e78 65%,#1b6a9b 100%);color:white;overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;padding-top:66px;padding-bottom:70px;min-height:480px}
+.eyebrow{color:#ffd77e;font-size:13px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.07;margin:14px 0 18px;max-width:620px}.hero p{font-size:17px;line-height:1.7;color:#e1edf6;max-width:550px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn-outline{border:1px solid #ffffff80;color:white;padding:12px 18px;border-radius:10px;font-weight:750}
+.hero-art{min-height:290px;border-radius:28px;background:linear-gradient(145deg,#e8f2fa,#a8cde2);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.road{position:absolute;width:125%;height:90px;background:#344b5d;transform:rotate(-19deg);bottom:25px;left:-10%;border-top:5px solid #f9f9f9;border-bottom:5px solid #f9f9f9}
+.car{z-index:1;font-size:112px;filter:drop-shadow(0 16px 10px #17364c55);transform:translateY(-5px)}
+.art-tag{position:absolute;z-index:2;top:20px;left:20px;background:#fff;color:#17364c;padding:10px 14px;border-radius:12px;font-weight:800;box-shadow:0 8px 25px #18384a20}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-28px;position:relative}
+.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;text-align:center;box-shadow:0 8px 25px #0d2c4610}.stat b{display:block;font-size:20px;color:var(--blue)}.stat small{color:var(--muted)}
+section{padding:66px 0}.section-head{text-align:center;margin:0 auto 30px;max-width:650px}.section-head h2{font-size:32px;margin:0 0 9px;color:var(--navy)}.section-head p{color:var(--muted);line-height:1.6;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{border:1px solid var(--line);border-radius:17px;padding:23px;background:#fff}.service .ico{font-size:34px}.service h3{margin:12px 0 7px}.service p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.booking{background:var(--bg)}.booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}.booking-copy{background:var(--navy);color:white;padding:28px;border-radius:20px}.booking-copy h2{font-size:29px;margin:0 0 12px}.booking-copy p{color:#d5e4f0;line-height:1.7}.check{display:flex;gap:10px;margin:17px 0;color:#edf5fb}
+form{background:white;padding:26px;border-radius:20px;border:1px solid var(--line);box-shadow:0 10px 30px #0d2c460b}.form-title{font-size:21px;font-weight:850;margin-bottom:5px}.hint{font-size:13px;color:var(--muted);margin-bottom:18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:750;margin-bottom:6px}input,select,textarea{width:100%;padding:13px;border:1px solid #d6e0e9;border-radius:10px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #a7d2f3;border-color:var(--blue)}textarea{min-height:78px;resize:vertical}.submit{width:100%;margin-top:17px;background:#16834c;color:#fff;padding:15px;border:0;border-radius:11px;font-size:16px;font-weight:850;cursor:pointer}.fine{font-size:12px;color:var(--muted);line-height:1.5;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:16px;background:#f5f8fb}.num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dceefa;color:#145a8d;font-weight:900}.step h3{margin:13px 0 6px}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+footer{background:#0b2033;color:#dce7ef;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aabac8}
+.float{position:fixed;right:18px;bottom:18px;background:#16834c;color:#fff;padding:14px 18px;border-radius:40px;font-weight:850;box-shadow:0 8px 25px #071d2b45;z-index:8}
+@media(max-width:760px){.navlinks{display:none}.hero-inner,.booking-grid{grid-template-columns:1fr}.hero-inner{padding-top:45px;padding-bottom:55px}.hero-art{min-height:220px}.car{font-size:88px}.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.stats{margin-top:-15px}.stat{padding:13px 7px}.stat b{font-size:17px}.stat small{font-size:11px}section{padding:48px 0}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.section-head h2{font-size:27px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">MATHURA <span>RIDE</span></a>
+<div class="navlinks"><a href="#services">Services</a><a href="#booking">Book a Cab</a><a href="#how">How it works</a></div>
+<a class="navcta" href="#booking">Book Now</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="wrap hero-inner">
+<div><div class="eyebrow">Mathura • Vrindavan • Nearby routes</div><h1>Your Journey,<br>Our Responsibility.</h1>
+<p>Mathura aur Vrindavan mein local travel, sightseeing aur outstation trips ke liye cab booking. Apni pasand ki gaadi aur pickup details bhejiye.</p>
+<div class="hero-actions"><a class="btn" href="#booking">Book Your Ride</a><a class="btn-outline" href="https://wa.me/917819024372?text=Namaste%2C%20mujhe%20cab%20book%20karni%20hai.">WhatsApp Us</a></div></div>
+<div class="hero-art"><div class="art-tag">Safe • Comfortable • Convenient</div><div class="car">🚕</div><div class="road"></div></div>
+</div></div>
+<div class="wrap"><div class="stats">
+<div class="stat"><b>24/7</b><small>Booking enquiries</small></div><div class="stat"><b>Local + Outstation</b><small>Trip options</small></div><div class="stat"><b>Easy</b><small>WhatsApp booking</small></div>
+</div></div>
+<section id="services"><div class="wrap"><div class="section-head"><h2>Choose Your Ride</h2><p>Apni journey ke hisaab se cab request bhejein. Final availability aur fare phone par confirm hoga.</p></div>
+<div class="services">
+<div class="service"><div class="ico">🏙️</div><h3>Local City Ride</h3><p>Mathura aur Vrindavan ke andar local pickup, drop aur daily travel.</p></div>
+<div class="service"><div class="ico">🛕</div><h3>Temple & Sightseeing</h3><p>Mandir darshan aur popular places ghoomne ke liye cab.</p></div>
+<div class="service"><div class="ico">🛣️</div><h3>Outstation Trip</h3><p>Mathura se nearby cities aur long-distance travel ke liye booking request.</p></div>
+</div></div></section>
+<section class="booking" id="booking"><div class="wrap"><div class="section-head"><h2>Book Your Cab</h2><p>Form bhariye. Details WhatsApp par khulengi—message bhejne ke baad hamari team booking confirm karegi.</p></div>
+<div class="booking-grid">
+<div class="booking-copy"><h2>Plan your trip in a few steps.</h2><p>Pickup, destination aur travel time batayein. Hum gaadi ki availability aur total fare confirm karenge.</p>
+<div class="check">✓ &nbsp; Apni aur partner drivers ki gaadiyan</div><div class="check">✓ &nbsp; Local, sightseeing aur outstation</div><div class="check">✓ &nbsp; Booking confirmation WhatsApp par</div></div>
+<form id="cabForm">
+<div class="form-title">Trip Details</div><div class="hint">Saari zaroori details bharein</div>
+<div class="fields">
+<div class="field"><label for="name">Your Name *</label><input id="name" required placeholder="Naam"></div>
+<div class="field"><label for="phone">Mobile Number *</label><input id="phone" required inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="10 digit number"></div>
+<div class="field"><label for="pickup">Pickup Location *</label><input id="pickup" required placeholder="Jaise: Mathura Junction"></div>
+<div class="field"><label for="drop">Destination *</label><input id="drop" required placeholder="Jaise: Banke Bihari Mandir"></div>
+<div class="field"><label for="date">Journey Date *</label><input id="date" type="date" required></div>
+<div class="field"><label for="time">Pickup Time *</label><input id="time" type="time" required></div>
+<div class="field"><label for="car">Vehicle Preference</label><select id="car"><option>Any available cab</option><option>Hatchback</option><option>Sedan</option><option>SUV / 6-7 Seater</option><option>Tempo Traveller</option></select></div>
+<div class="field"><label for="trip">Trip Type</label><select id="trip"><option>Local</option><option>Temple / Sightseeing</option><option>One Way</option><option>Round Trip</option><option>Outstation</option></select></div>
+<div class="field full"><label for="extra">Extra Details (optional)</label><textarea id="extra" placeholder="Passengers, luggage ya koi aur request"></textarea></div>
+</div>
+<button class="submit" type="submit">Continue on WhatsApp →</button>
+<div class="fine">Abhi yeh enquiry-based booking hai. WhatsApp par message bhejne ke baad fare aur driver availability confirm hogi. Online payment abhi enable nahi hai.</div>
+</form>
+</div></div></section>
+<section id="how"><div class="wrap"><div class="section-head"><h2>How It Works</h2><p>Booking ka simple process</p></div><div class="steps">
+<div class="step"><div class="num">1</div><h3>Enter Trip Details</h3><p>Pickup, destination, date aur gaadi ki preference select karein.</p></div>
+<div class="step"><div class="num">2</div><h3>Send on WhatsApp</h3><p>Aapki booking request WhatsApp par ready ho jayegi. Send par tap karein.</p></div>
+<div class="step"><div class="num">3</div><h3>Get Confirmation</h3><p>Team aapse contact karke fare, driver aur availability confirm karegi.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>MATHURA RIDE</b><br><small>Cab booking for Mathura & Vrindavan</small></div><div><b>Booking & Support</b><br><a href="tel:7819024372">+91 78190 24372</a><br><small>WhatsApp booking available</small></div><small>© <span id="year"></span> Mathura Ride. All rights reserved.</small></div></footer>
+<a class="float" href="https://wa.me/917819024372?text=Namaste%2C%20mujhe%20cab%20book%20karni%20hai.">WhatsApp</a>
+<script>
+const dateInput=document.getElementById('date');
+const today=new Date(); const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateInput.min=localToday; document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('cabForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const phone=document.getElementById('phone').value.trim();
+ if(!/^[6-9]\d{9}$/.test(phone)){alert('Sahi 10 digit mobile number dalein.');return;}
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Namaste Mathura Ride! Mujhe cab booking karni hai.%0A%0AName: ${encodeURIComponent(v('name'))}%0AMobile: ${encodeURIComponent(phone)}%0APickup: ${encodeURIComponent(v('pickup'))}%0ADestination: ${encodeURIComponent(v('drop'))}%0ADate: ${encodeURIComponent(v('date'))}%0ATime: ${encodeURIComponent(v('time'))}%0AVehicle: ${encodeURIComponent(v('car'))}%0ATrip: ${encodeURIComponent(v('trip'))}%0AExtra details: ${encodeURIComponent(v('extra')||'Nahi')}`;
+ window.open('https://wa.me/917819024372?text='+msg,'_blank');
+});
+</script>
+</body></html>
